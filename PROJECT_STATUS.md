@@ -1,5 +1,13 @@
 # Projektstand am 01.01.2027
 
+## Aktueller Abgleich
+
+GitHub main und development standen vor dieser Dokumentationsänderung beide auf `866dd58`. Netlify meldete für hpu-hashimoto.de den produktiven Deploy von main mit diesem Commit. Zuletzt geändert wurde die Passwortanzeige im Mitgliederbereich. Frühere Freigaben gelten nur für die damaligen Änderungen.
+
+Vor dem nächsten Gerätewechsel auf beiden Macs die Sicherung und den lokalen Git-Stand gemäß WORKFLOW.md prüfen. Die lokale Vorschau einschließlich Login benötigt Node 22+ und die separat verwalteten Geheimnisse. Der statische Server reicht für öffentliche Seiten. Die älteren Prüfberichte unten dokumentieren den jeweiligen damaligen Stand.
+
+## Historischer Ausgangspunkt
+
 Ausgangspunkt für development ist GitHub main bei `91945a4`. Der produktive Netlify-Deploy für hpu-hashimoto.de verwendet denselben Commit. Diese Einrichtung ändert ausschließlich Dokumentation.
 
 ## Letzte Arbeiten
