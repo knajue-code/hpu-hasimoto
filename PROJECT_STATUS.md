@@ -44,3 +44,6 @@ Alle angezeigten Kapitelüberschriften und Beschreibungen in Chrome gegen Ablefy
 ### Produktionsvorbereitung Mitgliederbereich
 - Öffentliches Repository. Die Kursdaten unter netlify/course/content.mjs sind verschlüsselt. Lokale Originaltexte in .env.course.mjs und Zugangsdaten in .env.members niemals einchecken. Für den zweiten Mac separat sicher übertragen. Änderungen am Original anschließend mit Node 22+ per node --env-file=.env.members scripts/pack-course.mjs verpacken und mit node --env-file=.env.members scripts/test-mitglieder.mjs prüfen.
 - Der Server benötigt COURSE_KEY und MEMBERS_PASSWORD. Abgleich des entschlüsselten Kurses mit der lokalen Quelle, Login und Sitzungsprüfung erfolgreich. Produktionsfreigabe erteilt, Deploymentstatus in Netlify prüfen.
+
+### Passwortfeld
+Augensymbol mit dynamischer Beschriftung für Screenreader und 44 px Bedienfläche. Lokaler Dateibaum vor Änderung identisch mit GitHub fdd55c6, direkter Git-Abruf weiterhin eingeschränkt.

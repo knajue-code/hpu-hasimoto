@@ -6,8 +6,8 @@
 <link rel="stylesheet" href="/assets/fonts.css">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/site-design.css">
-<link rel="stylesheet" href="/mitgliederbereich/kurs.css?v=7">
-<script defer src="/app.js"></script><script defer src="/mitgliederbereich/kurs.js?v=7"></script>
+<link rel="stylesheet" href="/mitgliederbereich/kurs.css?v=8">
+<script defer src="/app.js"></script><script defer src="/mitgliederbereich/kurs.js?v=8"></script>
 </head><body><header><div class="header-inner"><a class="brand" href="/"><img alt="HPU &amp; Hashimoto Mentoring" height="550" src="/assets/4678553155e567b7.png" width="1080"/></a><button aria-controls="navigation" aria-expanded="false" aria-label="Menü öffnen" class="menu-toggle"><span></span><span></span></button><nav id="navigation"><a class="" href="/hpu-hashimoto-mentoring/">Mentoring</a><a class="" href="/wissen/">Wissen</a><a class="" href="/ueber-mich/">Über mich</a><a class="" href="/rabatte/">Rabatte</a><a class="nav-cta" href="/hpu-hashimoto-starter-guide/">Starter Guide</a></nav></div></header>
 <main id="academy">
 <section id="login">
@@ -18,7 +18,10 @@
 <p>Schön, dass du da bist! Mit deinem Kurspasswort gelangst du zu den Videos und Unterlagen.</p>
 <form>
 <label for="pw">Kurspasswort</label>
-<div class="field"><input id="pw" type="password" autocomplete="current-password" maxlength="160" required><button type="button" id="reveal" aria-controls="pw">Anzeigen</button></div>
+<div class="field"><input id="pw" type="password" autocomplete="current-password" maxlength="160" required><button type="button" id="reveal" aria-controls="pw" aria-label="Passwort anzeigen" title="Passwort anzeigen">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.3"/><path class="slash" d="M3 3L21 21"/>
+</svg></button></div>
 <p role="alert" id="error"></p>
 <button class="button" type="submit">Zum Kurs &nbsp; →</button>
 </form>

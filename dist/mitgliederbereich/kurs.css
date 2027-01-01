@@ -75,3 +75,6 @@ aside{padding:10px 20px;font-size:16px}
 @media(max-width:660px){.clips{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.clips{grid-template-columns:minmax(0,290px);justify-content:center;gap:26px}}
 .lesson-copy{white-space:pre-line}
+#academy #reveal{display:grid;place-items:center;flex:0 0 44px;height:44px;border-radius:50%}
+#reveal:hover{background:#fcf8f7}
+#pw[type=password]+#reveal .slash{display:none}

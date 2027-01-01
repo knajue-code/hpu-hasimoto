@@ -21,8 +21,7 @@
     $('login').hidden=false
     $('error').textContent=message
     form.reset()
-    $('pw').type='password'
-    $('reveal').textContent='Anzeigen'
+    setVisible(false)
   }
   function render(focus=true) {
     if(!modules) return
@@ -114,11 +113,13 @@
       if(id===generation) lock('Der Kurszugang ist gerade nicht erreichbar. Bitte versuche es später erneut.')
     }
   }
-  $('reveal').onclick=()=>{
-    const hide=$('pw').type==='text'
-    $('pw').type=hide?'password':'text'
-    $('reveal').textContent=hide?'Anzeigen':'Verbergen'
+  function setVisible(visible) {
+    $('pw').type=visible?'text':'password'
+    const label=visible?'Passwort verbergen':'Passwort anzeigen'
+    $('reveal').setAttribute('aria-label',label)
+    $('reveal').title=label
   }
+  $('reveal').onclick=()=>setVisible($('pw').type==='password')
   form.onsubmit=event=>{event.preventDefault();access($('pw').value)}
   $('leave').onclick=async()=>{
     lock()
